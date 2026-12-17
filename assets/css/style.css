@@ -193,6 +193,8 @@ p { margin: 0 0 1em; }
 .app__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .app__icon { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-size: 1.2rem; color: #fff; background: linear-gradient(135deg, #e10600, #8a0400); }
 .app__icon--web { background: linear-gradient(135deg, #ff8a00, #e10600); }
+.app__icon--soon { background: linear-gradient(135deg, #3b82f6, #1e3a8a); }
+.app__date--soon { color: #04130a !important; background: var(--accent); padding: .25em .7em; border-radius: 999px; font-family: inherit !important; }
 .app__date { font-size: .78rem; font-weight: 700; color: var(--muted); font-family: ui-monospace, monospace; }
 .app h4 { font-size: 1.2rem; margin-bottom: .15rem; }
 .app__kind { font-size: .85rem; font-weight: 600; color: var(--accent) !important; margin-bottom: .7rem; }
