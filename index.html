@@ -1,132 +1,240 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
-    <title>Joaquim Francalanci Portfolio</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joaquim Francalanci · Data Analyst</title>
+  <meta name="description" content="Portfolio di Joaquim Francalanci, Data Analyst: dashboard Power BI e Tableau, analisi dati con Python, R e SQL.">
+  <meta property="og:title" content="Joaquim Francalanci · Data Analyst">
+  <meta property="og:description" content="Dashboard, analisi dati e progetti di Business Intelligence.">
+  <meta property="og:image" content="assets/images/thumb-kickstarter.webp">
+  <link rel="icon" href="assets/images/profile.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply saved theme/language before paint to avoid flashes
+    (function () {
+      var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem('lang') || ((navigator.language || 'it').slice(0, 2) === 'it' ? 'it' : 'en');
+      document.documentElement.lang = l;
+    })();
+  </script>
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-             <div class="links">
-                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html">Home</a></div>
-                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About</a></div>
-                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#skills">Skills</a></div>
-                 <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="projects.html">Projects</a></div>
-                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="blog.html">Blog</a></div>
-                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="#contact">Contact Us</a></div>
-            </div>
-            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
-        </div>
-        <div class="dropdown">
-             <div class="links">
-                <a href="index.html">Home</a>
-                <a href="about.html">About</a>
-                 <a href="#skills">Skills</a>
-                  <a href="projects.html">Projects</a>
-                <a href="blog.html">Blog</a>
-                <a href="#contact">Contact Us</a>
-                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
-            </div>
-        </div>
-    </nav>
-        <section id="home">
-            <div class="main-container">
-                <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
-                    <img src="assets/images/main.png" alt="Joaquim Francalanci">
-                </div>
-                <div class="content">
-                    <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hey I'm <span>Joaquim</span></h1>
-                    <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a <span></span></div>
-                    <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">Passionate data analyst leveraging insights to drive informed decisions. Proficient in data mining, statistical analysis, and visualization. Let's transform data into strategic advantage.</p>
-                    <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
-                        <a href="https://github.com/J0joFra" ><i class="fa-brands fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/joaquim-francalanci/"><i class="fa-brands fa-linkedin"></i></a>
-                        <a href="https://www.youtube.com/channel/UC9bo37JD_qtWQkXSWsLngdw" ><i class="fa-brands fa-youtube"></i></a>
-                    </div>
-                    <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
-                        <a href="assets/images/cv_download.pdf" download="joaquim_cv.pdf"><button>Download CV</button></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="skills" class="skills-section">
-            <div class="section-container">
-                <h2 data-aos="fade-down" data-aos-duration="1000">My Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-                        <i class="fa-solid fa-database"></i>
-                        <h3>Data Mining</h3>
-                        <p>Data extraction, cleaning, and transformation techniques.</p>
-                    </div>
-                    <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
-                        <i class="fa-solid fa-code"></i>
-                        <h3>Programming</h3>
-                        <p>Python, R, SQL proficiency for data analysis.</p>
-                    </div>
-                    <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-                        <i class="fa-solid fa-chart-pie"></i>
-                        <h3>Data Visualization</h3>
-                        <p>Tableau, Power BI for presenting data insights.</p>
-                    </div>
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">JF<span>.</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" data-i18n="nav.about">Chi sono</a>
+        <a href="#skills" data-i18n="nav.skills">Competenze</a>
+        <a href="#projects" data-i18n="nav.projects">Progetti</a>
+        <a href="#journey" data-i18n="nav.journey">Percorso</a>
+        <a href="#contact" data-i18n="nav.contact">Contatti</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="langToggle" aria-label="Cambia lingua / Change language"><span id="langLabel">EN</span></button>
+        <button class="icon-btn" id="themeToggle" aria-label="Tema chiaro/scuro"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn nav__burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
 
-                    <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
-                        <i class="fa-solid fa-comments"></i>
-                        <h3>Communication</h3>
-                        <p>Conveying complex information to non-technical audiences.</p>
-                    </div>
-                    <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="700">
-                        <i class="fa-solid fa-brain"></i>
-                        <h3>Problem Solving</h3>
-                        <p>Developing and implementing ML algorithms.</p>
-                    </div>
-                        <div class="skill" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">
-                        <i class="fa-solid fa-sitemap"></i>
-                        <h3>Teamwork</h3>
-                        <p>Working collaboratively to achieve project goals.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <main>
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero__text reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Ciao, sono</p>
+        <h1>Joaquim Francalanci</h1>
+        <p class="hero__role"><span data-i18n="hero.role">Data Analyst</span> <span class="accent">·</span> <span>Big Data Specialist</span></p>
+        <p class="hero__lead" data-i18n="hero.lead">Trasformo dati grezzi in dashboard chiare e insight concreti, per aiutare le persone a prendere decisioni migliori.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary" data-i18n="hero.cta1">Guarda i progetti</a>
+          <a href="assets/images/cv_download.pdf" download="Joaquim_Francalanci_CV.pdf" class="btn btn--ghost"><i class="fa-solid fa-download"></i> <span data-i18n="hero.cta2">Scarica CV</span></a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/J0joFra" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/joaquim-francalanci/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://www.youtube.com/@jofrancalanci" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="hero__photo reveal">
+        <div class="hero__ring"></div>
+        <img src="assets/images/profile.webp" alt="Joaquim Francalanci" width="400" height="400">
+      </div>
+    </section>
 
-        <section id="contact" class="contact-section">
-            <div class="section-container">
-                <h2 data-aos="fade-down" data-aos-duration="1000">Contact Me</h2>
-                <div class="contact-form" data-aos="zoom-in-down" data-aos-duration="1000">
-                    <form>
-                         <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                         </div>
-                         <div class="form-group">
-                           <label for="email">Email</label>
-                           <input type="email" id="email" name="email" required>
-                         </div>
-                         <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                         </div>
-                         <button type="submit">Send Message</button>
-                   </form>
-                </div>
-            </div>
-        </section>
-        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-        <script>
-          AOS.init({offset:0});
-        </script>
-        <script>
-            function hamburg(){
-                const navbar = document.querySelector(".dropdown")
-                navbar.style.transform = "translateY(0px)"
-            }
-            function cancel(){
-                const navbar = document.querySelector(".dropdown")
-                navbar.style.transform = "translateY(-500px)"
-            }
-        </script>
+    <!-- STATS -->
+    <section class="container stats reveal">
+      <div class="stat"><strong>7</strong><span data-i18n="stats.projects">dashboard pubblicate</span></div>
+      <div class="stat"><strong>3</strong><span data-i18n="stats.internships">esperienze in azienda</span></div>
+      <div class="stat"><strong>10+</strong><span data-i18n="stats.tools">strumenti e linguaggi</span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <h2 class="section__title reveal"><span class="num">01</span> <span data-i18n="about.title">Chi sono</span></h2>
+      <div class="about reveal">
+        <div>
+          <p data-i18n="about.p1">Sono un Data Analyst con una formazione da Big Data Specialist all'ITS Angelo Rizzoli di Milano. Mi occupo dell'intero ciclo del dato: estrazione, pulizia, modellazione e visualizzazione.</p>
+          <p data-i18n="about.p2">Ho iniziato con l'alternanza scuola-lavoro in SAS Institute e in altre aziende milanesi, dove ho costruito i primi report e dashboard. Oggi uso soprattutto Power BI, Tableau, Python e SQL per raccontare storie con i dati, dalla sanità alla musica, dalla logistica alla mobilità elettrica.</p>
+          <p data-i18n="about.p3">Mi piace lavorare in team, spiegare risultati complessi in modo semplice anche a chi non è tecnico, e affrontare i problemi con un approccio analitico.</p>
+        </div>
+        <ul class="about__facts">
+          <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="about.loc">Provincia di Lodi / Milano, Italia</span></li>
+          <li><i class="fa-solid fa-graduation-cap"></i> ITS Angelo Rizzoli · Big Data Specialist</li>
+          <li><i class="fa-solid fa-language"></i> <span data-i18n="about.lang">Italiano (madrelingua), Inglese, Francese</span></li>
+          <li><i class="fa-solid fa-person-running"></i> <span data-i18n="about.hobby">Calcio, corsa, nuoto, trekking, sci di fondo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <h2 class="section__title reveal"><span class="num">02</span> <span data-i18n="skills.title">Competenze</span></h2>
+      <div class="skills">
+        <article class="card reveal">
+          <i class="fa-solid fa-chart-pie card__icon"></i>
+          <h3 data-i18n="skills.viz">Data Visualization</h3>
+          <p data-i18n="skills.vizD">Dashboard interattive e report per comunicare i risultati.</p>
+          <div class="tags"><span>Power BI</span><span>Power Query</span><span>Tableau</span><span>Excel</span></div>
+        </article>
+        <article class="card reveal">
+          <i class="fa-solid fa-code card__icon"></i>
+          <h3 data-i18n="skills.prog">Programmazione</h3>
+          <p data-i18n="skills.progD">Analisi, automazione e machine learning.</p>
+          <div class="tags"><span>Python</span><span>R</span><span>Java</span><span>C / C++</span><span>HTML · CSS · JS</span></div>
+        </article>
+        <article class="card reveal">
+          <i class="fa-solid fa-database card__icon"></i>
+          <h3 data-i18n="skills.db">Database</h3>
+          <p data-i18n="skills.dbD">Modellazione e interrogazione di dati relazionali e NoSQL.</p>
+          <div class="tags"><span>SQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Neo4j</span></div>
+        </article>
+        <article class="card reveal">
+          <i class="fa-solid fa-screwdriver-wrench card__icon"></i>
+          <h3 data-i18n="skills.tools">Strumenti</h3>
+          <p data-i18n="skills.toolsD">L'ambiente con cui lavoro ogni giorno.</p>
+          <div class="tags"><span>Git &amp; GitHub</span><span>Docker</span><span>SAS Viya</span><span>Office</span></div>
+        </article>
+        <article class="card reveal">
+          <i class="fa-solid fa-users card__icon"></i>
+          <h3 data-i18n="skills.soft">Soft skill</h3>
+          <p data-i18n="skills.softD">Come lavoro con le persone.</p>
+          <div class="tags"><span data-i18n="skills.s1">Lavoro di squadra</span><span data-i18n="skills.s2">Comunicazione</span><span data-i18n="skills.s3">Problem solving</span><span data-i18n="skills.s4">Pensiero critico</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <h2 class="section__title reveal"><span class="num">03</span> <span data-i18n="projects.title">Progetti</span></h2>
+      <p class="section__intro reveal" data-i18n="projects.intro">Una selezione di dashboard realizzate su dataset reali. Clicca su un progetto per vederlo in azione.</p>
+      <div class="filters reveal" id="filters"></div>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section container" id="journey">
+      <h2 class="section__title reveal"><span class="num">04</span> <span data-i18n="journey.title">Percorso</span></h2>
+      <div class="journey">
+        <div class="reveal">
+          <h3 class="journey__head"><i class="fa-solid fa-briefcase"></i> <span data-i18n="journey.work">Esperienza</span></h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__date">2019 – 2021</span>
+              <h4 data-i18n="journey.sas">Data Scientist · Alternanza scuola-lavoro</h4>
+              <p class="timeline__org">SAS Institute · Milano</p>
+              <p data-i18n="journey.sasD">Pulizia dei dati, data visualization, dashboard e report, presentazione dei risultati con SAS Viya, Excel e PowerPoint.</p>
+            </li>
+            <li>
+              <span class="timeline__date">2020</span>
+              <h4 data-i18n="journey.bid">Data Scientist · Alternanza scuola-lavoro</h4>
+              <p class="timeline__org">BID Company S.r.l. · Milano</p>
+              <p data-i18n="journey.bidD">Pulizia dei dati, dashboard e report.</p>
+            </li>
+            <li>
+              <span class="timeline__date">2019</span>
+              <h4 data-i18n="journey.fm">Data Scientist · Alternanza scuola-lavoro</h4>
+              <p class="timeline__org">Forma Mentis S.r.l. · Milano</p>
+              <p data-i18n="journey.fmD">Pulizia dei dati, dashboard, report e presentazioni.</p>
+            </li>
+            <li>
+              <span class="timeline__date">2018 – 2022</span>
+              <h4 data-i18n="journey.vol">Volontariato</h4>
+              <p class="timeline__org">LOW-L Fest · Libera contro le mafie</p>
+              <p data-i18n="journey.volD">Biglietteria e gestione del pubblico a un festival; campo di volontariato con Libera a Castel Volturno.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <h3 class="journey__head"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="journey.edu">Formazione</span></h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__date">2023 – 2025</span>
+              <h4 data-i18n="journey.its">Big Data Specialist (ITS, EQF 5)</h4>
+              <p class="timeline__org">ITS Angelo Rizzoli · Milano</p>
+              <p data-i18n="journey.itsD">Python, R, MySQL, Redis, MongoDB, Neo4j, Tableau, Power BI, Git, Docker.</p>
+            </li>
+            <li>
+              <span class="timeline__date">2021 – 2023</span>
+              <h4 data-i18n="journey.uni">Sicurezza dei Sistemi e delle Reti Informatiche</h4>
+              <p class="timeline__org">Università degli Studi di Milano</p>
+              <p data-i18n="journey.uniD">C#, Java, sviluppo web, MySQL, sistemi operativi Windows e Linux.</p>
+            </li>
+            <li>
+              <span class="timeline__date">2016 – 2021</span>
+              <h4 data-i18n="journey.hs">Diploma di Liceo Scientifico</h4>
+              <p class="timeline__org">Liceo Giuseppe Novello · Codogno</p>
+              <p data-i18n="journey.hsD">Matematica, statistica e probabilità, fisica.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <h2 class="section__title reveal"><span class="num">05</span> <span data-i18n="contact.title">Contatti</span></h2>
+      <div class="contact reveal">
+        <div>
+          <p class="contact__lead" data-i18n="contact.lead">Cerchi un Data Analyst per il tuo team o hai un progetto in mente? Scrivimi, ti rispondo volentieri.</p>
+          <a class="contact__mail" href="mailto:jofrancalanci@gmail.com"><i class="fa-solid fa-envelope"></i> jofrancalanci@gmail.com</a>
+          <a class="contact__mail" href="https://www.linkedin.com/in/joaquim-francalanci/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> linkedin.com/in/joaquim-francalanci</a>
+        </div>
+        <form class="form" id="contactForm">
+          <label><span data-i18n="contact.name">Nome</span><input name="name" required autocomplete="name"></label>
+          <label><span data-i18n="contact.subject">Oggetto</span><input name="subject" required></label>
+          <label><span data-i18n="contact.message">Messaggio</span><textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn--primary" type="submit"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="contact.send">Invia messaggio</span></button>
+          <small class="form__hint" data-i18n="contact.hint">Il messaggio si apre nel tuo programma di posta.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Joaquim Francalanci</span>
+      <a href="#top" data-i18n="footer.top">Torna su ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <dialog class="modal" id="modal">
+    <button class="modal__close" id="modalClose" aria-label="Chiudi"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal__media"><img id="modalImg" alt=""></div>
+    <div class="modal__body">
+      <h3 id="modalTitle"></h3>
+      <div class="tags" id="modalTags"></div>
+      <p id="modalDesc"></p>
+      <div id="modalLinks" class="modal__links"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
